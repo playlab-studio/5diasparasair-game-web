@@ -1,0 +1,154 @@
+{
+ "roots": [
+  "87654321",
+  "335389949"
+ ],
+ "objects": {
+  "87654321": {
+   "id": "87654321",
+   "name": "TutorialIntro",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "87654323",
+     "enabled": true,
+     "type": "TutorialIntroController",
+     "fields": {
+      "slides": [],
+      "carregarDePastaExterna": 0,
+      "nomePastaExterna": "prints",
+      "carregarImagensDeResources": 1,
+      "pastaResourcesRelativa": "Tutorial",
+      "spriteFundo": {
+       "$sprite": {
+        "file": "Images/telafundoInicial.png",
+        "name": "telafundoInicial",
+        "x": 0,
+        "y": 0,
+        "w": 1820,
+        "h": 1214,
+        "px": 0.5,
+        "py": 0.5,
+        "ppu": 100,
+        "border": [
+         0,
+         0,
+         0,
+         0
+        ]
+       }
+      },
+      "spriteBotao": {
+       "$sprite": {
+        "file": "Images/Botao_pequeno.png",
+        "name": "Botao_pequeno",
+        "x": 0,
+        "y": 0,
+        "w": 761,
+        "h": 191,
+        "px": 0.5,
+        "py": 0.5,
+        "ppu": 100,
+        "border": [
+         0,
+         0,
+         0,
+         0
+        ]
+       }
+      },
+      "spriteBotaoHover": {
+       "$sprite": {
+        "file": "Images/BotaoAlternativo.png",
+        "name": "BotaoAlternativo",
+        "x": 0,
+        "y": 0,
+        "w": 732,
+        "h": 167,
+        "px": 0.5,
+        "py": 0.5,
+        "ppu": 100,
+        "border": [
+         0,
+         0,
+         0,
+         0
+        ]
+       }
+      },
+      "fonte": null,
+      "textoBotaoContinuar": "CONTINUAR",
+      "textoBotaoIniciar": "INICIAR JOGO",
+      "textoBotaoVoltar": "VOLTAR"
+     }
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "335389949": {
+   "id": "335389949",
+   "name": "Main Camera",
+   "active": true,
+   "tag": "MainCamera",
+   "layer": 0,
+   "components": [
+    {
+     "id": "335389950",
+     "enabled": true,
+     "type": "UniversalAdditionalCameraData"
+    },
+    {
+     "id": "335389951",
+     "enabled": true,
+     "type": "AudioListener"
+    },
+    {
+     "id": "335389952",
+     "enabled": true,
+     "type": "Camera",
+     "ortho": true,
+     "size": 5,
+     "bg": [
+      0.06,
+      0.06,
+      0.09,
+      1
+     ],
+     "clear": 2
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     -10
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "name": "tutorial"
+}

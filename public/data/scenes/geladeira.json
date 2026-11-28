@@ -1,0 +1,1044 @@
+{
+ "roots": [
+  "88000101",
+  "77112233",
+  "100000010",
+  "200000010",
+  "1280802377"
+ ],
+ "objects": {
+  "77112233": {
+   "id": "77112233",
+   "name": "GeladeiraRunner",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "77112235",
+     "enabled": true,
+     "type": "GeladeiraEntreDias",
+     "fields": {
+      "grupoFechado": {
+       "$go": "400000010"
+      },
+      "grupoAberto": {
+       "$go": "500000010"
+      },
+      "botaoAbrir": {
+       "$comp": "401000014",
+       "go": "401000010",
+       "type": "Button"
+      },
+      "containerItens": {
+       "$comp": "501000011",
+       "go": "501000010",
+       "type": "RectTransform"
+      },
+      "prefabBotaoItem": {
+       "$file": "Prefabs/Button.prefab"
+      },
+      "itensDisponiveis": [
+       {
+        "$asset": "Resources/Consumiveis/ItemConsumivel_Bolo.asset"
+       },
+       {
+        "$asset": "Resources/Consumiveis/ItemConsumivel_Enegetico.asset"
+       },
+       {
+        "$asset": "Resources/Consumiveis/ItemConsumivel_Pizza.asset"
+       }
+      ],
+      "painelTooltip": {
+       "$go": "945373081"
+      },
+      "textoNomeTooltip": {
+       "$comp": "1780582639",
+       "go": "1780582637",
+       "type": "TextMeshProUGUI"
+      },
+      "textoDescricaoTooltip": {
+       "$comp": "630510194",
+       "go": "630510192",
+       "type": "TextMeshProUGUI"
+      },
+      "registrarEscolhaNoSave": 1,
+      "atrasoAntesFecharSegundos": 2,
+      "nomeCenaGameplay": "TelaDias",
+      "atrasoExtraAntesTrocarCena": 0,
+      "tocaSons": {
+       "$comp": "77112236",
+       "go": "77112233",
+       "type": "AudioSource"
+      },
+      "somAbrirGeladeira": {
+       "$audio": "Sounds/geladeira/abrindo geladeira.mp3"
+      },
+      "sourceEfeitos": {
+       "$comp": "77112237",
+       "go": "77112233",
+       "type": "AudioSource"
+      },
+      "somPegarItem": {
+       "$audio": "Sounds/geladeira/pegada 3.mp3"
+      },
+      "somLuzGeladeira": {
+       "$audio": "Sounds/geladeira/Lampada vagabunda.mp3"
+      }
+     }
+    },
+    {
+     "id": "77112236",
+     "enabled": true,
+     "type": "AudioSource",
+     "clip": null,
+     "volume": 1,
+     "loop": false,
+     "playOnAwake": false,
+     "pitch": 1,
+     "mixer": null,
+     "mixerGroup": "0"
+    },
+    {
+     "id": "77112237",
+     "enabled": true,
+     "type": "AudioSource",
+     "clip": null,
+     "volume": 1,
+     "loop": false,
+     "playOnAwake": false,
+     "pitch": 1,
+     "mixer": null,
+     "mixerGroup": "0"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "88000101": {
+   "id": "88000101",
+   "name": "Main Camera",
+   "active": true,
+   "tag": "MainCamera",
+   "layer": 0,
+   "components": [
+    {
+     "id": "88000103",
+     "enabled": true,
+     "type": "Camera",
+     "ortho": true,
+     "size": 5,
+     "bg": [
+      0.12,
+      0.12,
+      0.13,
+      1
+     ],
+     "clear": 2
+    },
+    {
+     "id": "88000104",
+     "enabled": true,
+     "type": "AudioListener"
+    },
+    {
+     "id": "88000105",
+     "enabled": true,
+     "type": "UniversalAdditionalCameraData"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     -10
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "100000010": {
+   "id": "100000010",
+   "name": "EventSystem",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "100000012",
+     "enabled": true,
+     "type": "InputSystemUIInputModule"
+    },
+    {
+     "id": "100000013",
+     "enabled": true,
+     "type": "EventSystem"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "200000010": {
+   "id": "200000010",
+   "name": "GeladeiraCanvas",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "200000012",
+     "enabled": true,
+     "type": "Canvas",
+     "renderMode": 0,
+     "order": 100,
+     "layer": 0,
+     "planeDistance": 100,
+     "camera": "0"
+    },
+    {
+     "id": "200000013",
+     "enabled": true,
+     "type": "CanvasScaler",
+     "mode": 1,
+     "ref": [
+      1920,
+      1080
+     ],
+     "match": 1,
+     "scaleFactor": 1
+    },
+    {
+     "id": "200000014",
+     "enabled": true,
+     "type": "GraphicRaycaster"
+    }
+   ],
+   "children": [
+    "300000010",
+    "400000010",
+    "500000010"
+   ],
+   "parent": null,
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     0,
+     0,
+     0
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     0,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0,
+     0
+    ]
+   }
+  },
+  "300000010": {
+   "id": "300000010",
+   "name": "FundoTela",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "300000012",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/SombradeFundo.png",
+      "name": "SombradeFundo",
+      "x": 0,
+      "y": 0,
+      "w": 1820,
+      "h": 1214,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": false,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "200000010",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "400000010": {
+   "id": "400000010",
+   "name": "GeladeiraFechada",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [],
+   "children": [
+    "401000010",
+    "403000010"
+   ],
+   "parent": "200000010",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     2,
+     2,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     -3.2738,
+     -1.2676
+    ],
+    "size": [
+     888.248,
+     796.0127
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "401000010": {
+   "id": "401000010",
+   "name": "CorpoGeladeira",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "401000012",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/geladeiraFechadaSombra.png",
+      "name": "geladeiraFechadaSombra",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 2000,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": true,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    },
+    {
+     "id": "401000014",
+     "enabled": true,
+     "type": "Button",
+     "interactable": true,
+     "transition": 1,
+     "targetGraphic": "401000012",
+     "colors": {
+      "m_NormalColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_HighlightedColor": [
+       0.9607843,
+       0.9607843,
+       0.9607843,
+       1
+      ],
+      "m_PressedColor": [
+       0.78431374,
+       0.78431374,
+       0.78431374,
+       1
+      ],
+      "m_SelectedColor": [
+       0.9607843,
+       0.9607843,
+       0.9607843,
+       1
+      ],
+      "m_DisabledColor": [
+       0.78431374,
+       0.78431374,
+       0.78431374,
+       0.5019608
+      ]
+     },
+     "colorMultiplier": 1,
+     "hoverSprite": null,
+     "pressedSprite": null,
+     "onClick": []
+    }
+   ],
+   "children": [],
+   "parent": "400000010",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     18
+    ],
+    "size": [
+     -32,
+     -68
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "403000010": {
+   "id": "403000010",
+   "name": "LegendaFechada",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "403000012",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Toque na geladeira para abrir",
+     "fontSize": 22,
+     "color": [
+      0.85,
+      0.85,
+      0.85,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 0,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "Fonts/Fontedojogo2-Regular SDF.asset",
+     "raycastTarget": false,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "400000010",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0
+    ],
+    "anchorMax": [
+     0.5,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     8
+    ],
+    "size": [
+     480,
+     44
+    ],
+    "pivot": [
+     0.5,
+     0
+    ]
+   }
+  },
+  "500000010": {
+   "id": "500000010",
+   "name": "GeladeiraAberta",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [],
+   "children": [
+    "501000010",
+    "945373081"
+   ],
+   "parent": "200000010",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     2,
+     2,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     -3.2738,
+     -1.5259e-05
+    ],
+    "size": [
+     916.076,
+     665.0576
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "501000010": {
+   "id": "501000010",
+   "name": "Interior",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "501000012",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/GeladeiraAbertaProgresso.png",
+      "name": "GeladeiraAbertaProgresso",
+      "x": 0,
+      "y": 0,
+      "w": 1820,
+      "h": 1214,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": true,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": false,
+     "ppuMult": 1
+    },
+    {
+     "id": "501000014",
+     "enabled": true,
+     "type": "HorizontalLayoutGroup",
+     "spacing": 50,
+     "childAlignment": 4,
+     "controlW": false,
+     "controlH": false,
+     "expandW": false,
+     "expandH": false,
+     "padding": [
+      0,
+      0,
+      0,
+      50
+     ]
+    }
+   ],
+   "children": [],
+   "parent": "500000010",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     20
+    ],
+    "size": [
+     -32,
+     -72
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "630510192": {
+   "id": "630510192",
+   "name": "TextoDescricao",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "630510194",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "",
+     "fontSize": 18,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 1,
+     "valign": 512,
+     "style": 0,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      1.5291305e-05,
+      -0.81845856,
+      -9.1564216e-05,
+      -0.8184643
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "945373081",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     0.9266,
+     -9.142998
+    ],
+    "size": [
+     377.8942,
+     37.3053
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "945373081": {
+   "id": "945373081",
+   "name": "PainelTooltip",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "945373083",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/Botao_pequeno.png",
+      "name": "Botao_pequeno",
+      "x": 0,
+      "y": 0,
+      "w": 761,
+      "h": 191,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    },
+    {
+     "id": "945373085",
+     "enabled": true,
+     "type": "CanvasGroup",
+     "alpha": 1,
+     "interactable": true,
+     "blocksRaycasts": false
+    }
+   ],
+   "children": [
+    "1780582637",
+    "630510192"
+   ],
+   "parent": "500000010",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     2,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     -62,
+     -353
+    ],
+    "size": [
+     -480.8728,
+     -550.6011
+    ],
+    "pivot": [
+     0.5,
+     1
+    ]
+   }
+  },
+  "1280802377": {
+   "id": "1280802377",
+   "name": "InventarioConsumivel",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "1280802378",
+     "enabled": true,
+     "type": "InventarioConsumivel",
+     "fields": {
+      "catalogoItens": [
+       {
+        "$asset": "Resources/Consumiveis/ItemConsumivel_Bolo.asset"
+       },
+       {
+        "$asset": "Resources/Consumiveis/ItemConsumivel_Enegetico.asset"
+       },
+       {
+        "$asset": "Resources/Consumiveis/ItemConsumivel_Pizza.asset"
+       }
+      ]
+     }
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     5.57568,
+     1.21761,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "1780582637": {
+   "id": "1780582637",
+   "name": "TextoNome",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1780582639",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "",
+     "fontSize": 19,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      -0.81846714,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "945373081",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     -7.6294e-06,
+     25
+    ],
+    "size": [
+     278.04,
+     17.3615
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "name": "geladeira"
+}

@@ -1,0 +1,682 @@
+{
+ "roots": [
+  "855148011",
+  "997222309",
+  "1009837698",
+  "1067438241"
+ ],
+ "objects": {
+  "132707826": {
+   "id": "132707826",
+   "name": "Sair",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "132707828",
+     "enabled": true,
+     "type": "Button",
+     "interactable": true,
+     "transition": 2,
+     "targetGraphic": "132707829",
+     "colors": {
+      "m_NormalColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_HighlightedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_PressedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_SelectedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_DisabledColor": [
+       0.78431374,
+       0.78431374,
+       0.78431374,
+       0.5019608
+      ]
+     },
+     "colorMultiplier": 1,
+     "hoverSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pressedSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "onClick": [
+      {
+       "target": "1067438243",
+       "targetGo": "1067438241",
+       "targetType": "CreditosRolagem",
+       "method": "IrParaMenu",
+       "mode": 1,
+       "arg": null
+      }
+     ]
+    },
+    {
+     "id": "132707829",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/Botao_pequeno.png",
+      "name": "Botao_pequeno",
+      "x": 0,
+      "y": 0,
+      "w": 761,
+      "h": 191,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "758400888"
+   ],
+   "parent": "762260607",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     2,
+     2,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0
+    ],
+    "anchorMax": [
+     0.5,
+     0
+    ],
+    "anchoredPos": [
+     -559,
+     115
+    ],
+    "size": [
+     252.6959,
+     65
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "705972014": {
+   "id": "705972014",
+   "name": "fotogrupo",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "705972016",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/fot-grupo.jpg",
+      "name": "fot-grupo_0",
+      "x": 0,
+      "y": 0,
+      "w": 1451,
+      "h": 980,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "1166329452",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     6.675,
+     -4485
+    ],
+    "size": [
+     586.65,
+     308.8896
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "758400888": {
+   "id": "758400888",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "758400890",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "VOLTAR PRO MENU",
+     "fontSize": 18,
+     "color": [
+      0.9372549,
+      0.9372549,
+      0.9372549,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": true,
+     "sizeMin": 12,
+     "sizeMax": 18,
+     "wrap": 0,
+     "font": "Fonts/Fontedojogo2-Regular SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "132707826",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "762260607": {
+   "id": "762260607",
+   "name": "TelaFundo",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "762260609",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "1166329452",
+    "132707826"
+   ],
+   "parent": "997222309",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "855148011": {
+   "id": "855148011",
+   "name": "Main Camera",
+   "active": true,
+   "tag": "MainCamera",
+   "layer": 0,
+   "components": [
+    {
+     "id": "855148012",
+     "enabled": true,
+     "type": "AudioListener"
+    },
+    {
+     "id": "855148013",
+     "enabled": true,
+     "type": "Camera",
+     "ortho": true,
+     "size": 5,
+     "bg": [
+      0.19215687,
+      0.3019608,
+      0.4745098,
+      0
+     ],
+     "clear": 1
+    },
+    {
+     "id": "855148015",
+     "enabled": true,
+     "type": "UniversalAdditionalCameraData"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     -10
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "997222309": {
+   "id": "997222309",
+   "name": "Canvas",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "997222310",
+     "enabled": true,
+     "type": "GraphicRaycaster"
+    },
+    {
+     "id": "997222311",
+     "enabled": true,
+     "type": "CanvasScaler",
+     "mode": 1,
+     "ref": [
+      1920,
+      1080
+     ],
+     "match": 1,
+     "scaleFactor": 1
+    },
+    {
+     "id": "997222312",
+     "enabled": true,
+     "type": "Canvas",
+     "renderMode": 0,
+     "order": 0,
+     "layer": 0,
+     "planeDistance": 100,
+     "camera": "0"
+    }
+   ],
+   "children": [
+    "762260607"
+   ],
+   "parent": null,
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     0,
+     0,
+     0
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     0,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0,
+     0
+    ]
+   }
+  },
+  "1009837698": {
+   "id": "1009837698",
+   "name": "EventSystem",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "1009837699",
+     "enabled": true,
+     "type": "InputSystemUIInputModule"
+    },
+    {
+     "id": "1009837700",
+     "enabled": true,
+     "type": "EventSystem"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "1067438241": {
+   "id": "1067438241",
+   "name": "creditos",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "1067438243",
+     "enabled": true,
+     "type": "CreditosRolagem",
+     "fields": {
+      "nomeCenaTutorial": "tutorial",
+      "velocidade": 50,
+      "posicaoFinalY": 1500,
+      "velocidadeSinopse": 175,
+      "nomeDaCenaMenu": "menu"
+     }
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     1.06617,
+     -1.14376,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "1166329452": {
+   "id": "1166329452",
+   "name": "TextoCreditos",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1166329454",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "<size=120%><b>5 DIAS PARA SAIR</b></size>\n\n\n<b>DIREÇÃO e GERÊNCIA</b>\n\n<b>Direção Geral do Projeto</b>\nBeatriz Barreto Marreiros Barbosa\n\n<b>Gerência da Equipe</b>\nBeatriz Barreto Marreiros Barbosa\n\n<b>Concepção de Narrativa e Roteiro</b>\nBeatriz Barreto Marreiros Barbosa\n\n<b>Documentação (GDD)</b>\nBeatriz Barreto Marreiros Barbosa\n\n\n\n<b>DESENVOLVIMENTO E ENGENHARIA</b>\n\n<b>Líderes de Programação e Engenharia</b>\nAnderson Araújo do Vale\nCristovam Paulo de Brito Rocha\nGustavo Araújo do Vale\n\n<b>Implementação de Mecânicas</b>\nAnderson Araújo do Vale\nCristovam Paulo de Brito Rocha\nGustavo Araújo do Vale\n\n<b>Integração de Sistemas</b>\nAnderson Araújo do Vale\nCristovam Paulo de Brito Rocha\nGustavo Araújo do Vale\n\n\n\n<b>DEPARTAMENTO DE ARTE E VISUAL</b>\n\n<b>Direção de Arte (Estilo 2D)</b>\nGuilherme de Assis Rodrigues Bomfim\n\n<b>Criação de Personagens</b>\nGuilherme de Assis Rodrigues Bomfim\n\n<b>Design de Cenários e Interface</b>\nGuilherme de Assis Rodrigues Bomfim\n\n\n\n<b>CONTROLE DE QUALIDADE (QA)</b>\n\n<b>Garantia de Qualidade (QA)</b>\nLucas César Soares Pereira\n\n<b>Testes e Validação de Mecânicas</b>\nLucas César Soares Pereira\n\n\n\n<b>TECNOLOGIA E FERRAMENTAS</b>\n\n<b>Motor Gráfico (Engine)</b>\nUnity Engine\n\n<b>Arte Digital</b>\nKrita\n\n<b>Gestão do Projeto</b>\nTaiga\n\n<b>Controle de Versão</b>\nGit e GitLab\n\n\n\n<b>AGRADECIMENTOS</b>\n\n\n<b>Agradecimentos Especiais</b>\nA todos os universitários e estagiários que tentam sobreviver à ansiedade corporativa.\n\n\n\n\n<i>Nenhum estagiário foi demitido na vida real durante a produção deste jogo.</i>",
+     "fontSize": 36,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 256,
+     "style": 0,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    },
+    {
+     "id": "1166329456",
+     "enabled": true,
+     "type": "CreditosRolagem",
+     "fields": {
+      "nomeCenaTutorial": "tutorial",
+      "velocidade": 280,
+      "posicaoFinalY": 9000,
+      "velocidadeSinopse": 175,
+      "nomeDaCenaMenu": "MenuPrincipal"
+     }
+    }
+   ],
+   "children": [
+    "705972014"
+   ],
+   "parent": "762260607",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1.7,
+     2,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     300,
+     -656
+    ],
+    "size": [
+     600,
+     50
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "name": "creditos"
+}

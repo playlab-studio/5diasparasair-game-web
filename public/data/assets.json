@@ -1,0 +1,158 @@
+{
+ "Resources/Dificuldades/Dificuldade_Dificil.asset": {
+  "multiplicadorPaciencia": 0.7,
+  "tempoEntreItens": 1,
+  "chanceDeErroNoItem": 0.777,
+  "tempoEsperaInicial": 3,
+  "intervaloMinimoSumio": 5,
+  "intervaloMaximoSumio": 12,
+  "intervaloMinimoObservacao": 7,
+  "intervaloMaximoObservacao": 15,
+  "velocidadeBaseEstresse": 12,
+  "velocidadeRecuperacaoEstresse": 0.35,
+  "estresseMaximo": 50,
+  "velocidadeLinkedin": 1,
+  "tempoTotalDaPartida": 255,
+  "name": "Dificuldade_Dificil"
+ },
+ "Resources/Dificuldades/Dificuldade_Facil.asset": {
+  "multiplicadorPaciencia": 1.5,
+  "tempoEntreItens": 1,
+  "chanceDeErroNoItem": 0.294,
+  "tempoEsperaInicial": 8,
+  "intervaloMinimoSumio": 15,
+  "intervaloMaximoSumio": 30,
+  "intervaloMinimoObservacao": 3,
+  "intervaloMaximoObservacao": 6,
+  "velocidadeBaseEstresse": 7,
+  "velocidadeRecuperacaoEstresse": 1.5,
+  "estresseMaximo": 50,
+  "velocidadeLinkedin": 3,
+  "tempoTotalDaPartida": 120,
+  "name": "Dificuldade_Facil"
+ },
+ "Resources/Dificuldades/Dificuldade_Normal.asset": {
+  "multiplicadorPaciencia": 1,
+  "tempoEntreItens": 1,
+  "chanceDeErroNoItem": 0.604,
+  "tempoEsperaInicial": 5,
+  "intervaloMinimoSumio": 10,
+  "intervaloMaximoSumio": 20,
+  "intervaloMinimoObservacao": 5,
+  "intervaloMaximoObservacao": 10,
+  "velocidadeBaseEstresse": 8,
+  "velocidadeRecuperacaoEstresse": 0.5,
+  "estresseMaximo": 50,
+  "velocidadeLinkedin": 2,
+  "tempoTotalDaPartida": 185,
+  "name": "Dificuldade_Normal"
+ },
+ "Resources/Consumiveis/ItemConsumivel_Bolo.asset": {
+  "tipo": 3,
+  "nomeExibido": "Bolo",
+  "descricao": "Aumenta a Velocidade da Barra de Carregamento do Linkedin 15 segundos",
+  "icone": {
+   "$sprite": {
+    "file": "Images/Cupcake.png",
+    "name": "Cupcake_0",
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32,
+    "px": 0.5,
+    "py": 0.5,
+    "ppu": 100,
+    "border": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "somAoUsar": {
+   "$audio": "Sounds/consumiveis/mastigar.mp3"
+  },
+  "somEfeitoColateral": {
+   "$audio": "Sounds/consumiveis/2 power up.mp3"
+  },
+  "duracaoEfeito": 15,
+  "multiplicadorEstresse": 1,
+  "multiplicadorLinkedin": 2,
+  "ativarEfeitoVinheta": 0,
+  "maxAcumulavel": 5,
+  "name": "ItemConsumivel_Bolo"
+ },
+ "Resources/Consumiveis/ItemConsumivel_Enegetico.asset": {
+  "tipo": 1,
+  "nomeExibido": "Enegetico",
+  "descricao": "Ativa os Efeitos Visuais dos sons do ambiente por  45 segundos",
+  "icone": {
+   "$sprite": {
+    "file": "Images/Soda Can.png",
+    "name": "Soda Can_0",
+    "x": 4,
+    "y": 0,
+    "w": 24,
+    "h": 32,
+    "px": 0.5,
+    "py": 0.5,
+    "ppu": 100,
+    "border": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "somAoUsar": {
+   "$audio": "Sounds/consumiveis/2 bebendo.mp3"
+  },
+  "somEfeitoColateral": {
+   "$audio": "Sounds/consumiveis/2 power up.mp3"
+  },
+  "duracaoEfeito": 45,
+  "multiplicadorEstresse": 1,
+  "multiplicadorLinkedin": 1,
+  "ativarEfeitoVinheta": 1,
+  "maxAcumulavel": 5,
+  "name": "ItemConsumivel_Enegetico"
+ },
+ "Resources/Consumiveis/ItemConsumivel_Pizza.asset": {
+  "tipo": 2,
+  "nomeExibido": "Pizza",
+  "descricao": "Aumenta a Velocidade de Recuperação de Estresse  por 30 segundos",
+  "icone": {
+   "$sprite": {
+    "file": "Images/Pizza.png",
+    "name": "Pizza_0",
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32,
+    "px": 0.5,
+    "py": 0.5,
+    "ppu": 100,
+    "border": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "somAoUsar": {
+   "$audio": "Sounds/consumiveis/mastigar.mp3"
+  },
+  "somEfeitoColateral": {
+   "$audio": "Sounds/consumiveis/2 power up.mp3"
+  },
+  "duracaoEfeito": 30,
+  "multiplicadorEstresse": 2,
+  "multiplicadorLinkedin": 1,
+  "ativarEfeitoVinheta": 0,
+  "maxAcumulavel": 5,
+  "name": "ItemConsumivel_Pizza"
+ }
+}

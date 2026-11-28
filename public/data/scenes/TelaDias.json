@@ -1,0 +1,322 @@
+{
+ "roots": [
+  "1286506835",
+  "1863878912",
+  "175715811"
+ ],
+ "objects": {
+  "175715811": {
+   "id": "175715811",
+   "name": "EventSystem",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "175715812",
+     "enabled": true,
+     "type": "InputSystemUIInputModule"
+    },
+    {
+     "id": "175715813",
+     "enabled": true,
+     "type": "EventSystem"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "1286506835": {
+   "id": "1286506835",
+   "name": "Main Camera",
+   "active": true,
+   "tag": "MainCamera",
+   "layer": 0,
+   "components": [
+    {
+     "id": "1286506836",
+     "enabled": true,
+     "type": "AudioListener"
+    },
+    {
+     "id": "1286506837",
+     "enabled": true,
+     "type": "Camera",
+     "ortho": true,
+     "size": 5,
+     "bg": [
+      0.19215687,
+      0.3019608,
+      0.4745098,
+      0
+     ],
+     "clear": 1
+    },
+    {
+     "id": "1286506839",
+     "enabled": true,
+     "type": "UniversalAdditionalCameraData"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     -10
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "1863878912": {
+   "id": "1863878912",
+   "name": "Canvas",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1863878913",
+     "enabled": true,
+     "type": "GraphicRaycaster"
+    },
+    {
+     "id": "1863878914",
+     "enabled": true,
+     "type": "CanvasScaler",
+     "mode": 1,
+     "ref": [
+      1920,
+      1080
+     ],
+     "match": 1,
+     "scaleFactor": 1
+    },
+    {
+     "id": "1863878915",
+     "enabled": true,
+     "type": "Canvas",
+     "renderMode": 0,
+     "order": 0,
+     "layer": 0,
+     "planeDistance": 100,
+     "camera": "0"
+    }
+   ],
+   "children": [
+    "1933562709"
+   ],
+   "parent": null,
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     0,
+     0,
+     0
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     0,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0,
+     0
+    ]
+   }
+  },
+  "1933562709": {
+   "id": "1933562709",
+   "name": "Tela",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1933562711",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    },
+    {
+     "id": "1933562713",
+     "enabled": true,
+     "type": "IntroDiaController",
+     "fields": {
+      "textoDoDia": {
+       "$comp": "2048853411",
+       "go": "2048853409",
+       "type": "TextMeshProUGUI"
+      },
+      "nomeProximaCena": "gameplay",
+      "duracaoNaTelaSegundos": 2.5,
+      "permitirPularComCliqueOuEspaco": 1
+     }
+    }
+   ],
+   "children": [
+    "2048853409"
+   ],
+   "parent": "1863878912",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "2048853409": {
+   "id": "2048853409",
+   "name": "TextDia",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "2048853411",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Dia",
+     "fontSize": 100,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "Fonts/Fontedojogo2-Regular SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1933562709",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     2,
+     2,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     400,
+     150
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "name": "TelaDias"
+}

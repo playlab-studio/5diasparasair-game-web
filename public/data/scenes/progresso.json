@@ -1,0 +1,2741 @@
+{
+ "roots": [
+  "519420028",
+  "619394800",
+  "538780872",
+  "840192702",
+  "1362977739"
+ ],
+ "objects": {
+  "40670102": {
+   "id": "40670102",
+   "name": "Desafio",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "40670104",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "1638499949"
+   ],
+   "parent": "1531042856",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -135
+    ],
+    "size": [
+     -40,
+     24
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "56074086": {
+   "id": "56074086",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "56074088",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "X",
+     "fontSize": 18,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "239176357",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     18,
+     18
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "111145349": {
+   "id": "111145349",
+   "name": "Demitidos",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "111145351",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Demitidos: 0",
+     "fontSize": 20,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 1,
+     "valign": 256,
+     "style": 0,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1706472740",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -48
+    ],
+    "size": [
+     -40,
+     32
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "160588222": {
+   "id": "160588222",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "160588224",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Descrição",
+     "fontSize": 25,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 1,
+     "valign": 256,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      62.98181,
+      21.277618
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1175668208",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0.5
+    ],
+    "anchorMax": [
+     0,
+     0.5
+    ],
+    "anchoredPos": [
+     110,
+     -10
+    ],
+    "size": [
+     200,
+     50
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "208813294": {
+   "id": "208813294",
+   "name": "Fill Area",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [],
+   "children": [
+    "1268833736"
+   ],
+   "parent": "1386482532",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0.15
+    ],
+    "anchorMax": [
+     1,
+     0.85
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     -10,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "239176357": {
+   "id": "239176357",
+   "name": "Sair",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "239176359",
+     "enabled": true,
+     "type": "Button",
+     "interactable": true,
+     "transition": 2,
+     "targetGraphic": "239176360",
+     "colors": {
+      "m_NormalColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_HighlightedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_PressedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_SelectedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_DisabledColor": [
+       0.78431374,
+       0.78431374,
+       0.78431374,
+       0.5019608
+      ]
+     },
+     "colorMultiplier": 1,
+     "hoverSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pressedSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "onClick": [
+      {
+       "target": "1362977741",
+       "targetGo": "1362977739",
+       "targetType": "MenuProgressoController",
+       "method": "FecharPainel",
+       "mode": 1,
+       "arg": null
+      }
+     ]
+    },
+    {
+     "id": "239176360",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "56074086"
+   ],
+   "parent": "1531042856",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     1,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     3,
+     -1
+    ],
+    "size": [
+     40,
+     40
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "409168934": {
+   "id": "409168934",
+   "name": "ItensUsados",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "409168936",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Itens Passados no Caixa: 0",
+     "fontSize": 18,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 1,
+     "valign": 256,
+     "style": 0,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1706472740",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -92
+    ],
+    "size": [
+     -40,
+     32
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "519420028": {
+   "id": "519420028",
+   "name": "Main Camera",
+   "active": true,
+   "tag": "MainCamera",
+   "layer": 0,
+   "components": [
+    {
+     "id": "519420029",
+     "enabled": true,
+     "type": "AudioListener"
+    },
+    {
+     "id": "519420030",
+     "enabled": true,
+     "type": "UniversalAdditionalCameraData"
+    },
+    {
+     "id": "519420031",
+     "enabled": true,
+     "type": "Camera",
+     "ortho": true,
+     "size": 3.3,
+     "bg": [
+      0.19215687,
+      0.3019608,
+      0.4745098,
+      0
+     ],
+     "clear": 2
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     -0.013958,
+     -1.35,
+     -10
+    ],
+    "rot": 0.0,
+    "scale": [
+     0.925,
+     1,
+     1
+    ]
+   }
+  },
+  "538780872": {
+   "id": "538780872",
+   "name": "Canvas",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "538780873",
+     "enabled": true,
+     "type": "GraphicRaycaster"
+    },
+    {
+     "id": "538780874",
+     "enabled": true,
+     "type": "CanvasScaler",
+     "mode": 1,
+     "ref": [
+      1920,
+      1080
+     ],
+     "match": 1,
+     "scaleFactor": 1
+    },
+    {
+     "id": "538780875",
+     "enabled": true,
+     "type": "Canvas",
+     "renderMode": 0,
+     "order": 0,
+     "layer": 0,
+     "planeDistance": 100,
+     "camera": "0"
+    }
+   ],
+   "children": [
+    "600000010",
+    "2033111917"
+   ],
+   "parent": null,
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     0,
+     0,
+     0
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     0,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0,
+     0
+    ]
+   }
+  },
+  "600000010": {
+   "id": "600000010",
+   "name": "FundoMenu",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "600000012",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/telafundoInicial.png",
+      "name": "telafundoInicial",
+      "x": 0,
+      "y": 0,
+      "w": 1820,
+      "h": 1214,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": false,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "538780872",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     8,
+     6
+    ],
+    "size": [
+     24,
+     24
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "619394800": {
+   "id": "619394800",
+   "name": "Global Light 2D",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "619394801",
+     "enabled": true,
+     "type": "Light2D",
+     "lightType": 4,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "intensity": 1
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     -0.013958,
+     -1.35,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     0.925,
+     1,
+     1
+    ]
+   }
+  },
+  "722623928": {
+   "id": "722623928",
+   "name": "ClientesAtendidos",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "722623930",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Clientes Atendidos: 0",
+     "fontSize": 22,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 1,
+     "valign": 256,
+     "style": 0,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1706472740",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -136
+    ],
+    "size": [
+     -40,
+     32
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "770700001": {
+   "id": "770700001",
+   "name": "MolduraNotebook",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "770700004",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/notebookSave.png",
+      "name": "notebookSave",
+      "x": 0,
+      "y": 0,
+      "w": 1820,
+      "h": 1214,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": true,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": false,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "2033111917",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     800,
+     534
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "827712678": {
+   "id": "827712678",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "827712680",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "NOVO JOGO",
+     "fontSize": 22,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1620037087",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "840192702": {
+   "id": "840192702",
+   "name": "EventSystem",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "840192703",
+     "enabled": true,
+     "type": "InputSystemUIInputModule"
+    },
+    {
+     "id": "840192704",
+     "enabled": true,
+     "type": "EventSystem"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "864648954": {
+   "id": "864648954",
+   "name": "Celular",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "864648956",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/popupSave.png",
+      "name": "popupSave",
+      "x": 0,
+      "y": 0,
+      "w": 593,
+      "h": 447,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": true,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "1531042856",
+    "1611464379"
+   ],
+   "parent": "2033111917",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     0.48,
+     0.48,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     30,
+     40
+    ],
+    "size": [
+     600,
+     450
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "967916198": {
+   "id": "967916198",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "967916200",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "JOGAR",
+     "fontSize": 22,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1542785668",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1048758630": {
+   "id": "1048758630",
+   "name": "Perfil",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [],
+   "children": [
+    "1532512172",
+    "1714900348"
+   ],
+   "parent": "1531042856",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -44
+    ],
+    "size": [
+     -40,
+     68
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1152601780": {
+   "id": "1152601780",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1152601782",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Progresso\t",
+     "fontSize": 25,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 1,
+     "valign": 256,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      62.98181,
+      21.277618
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1161587278",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0.5
+    ],
+    "anchorMax": [
+     0,
+     0.5
+    ],
+    "anchoredPos": [
+     110,
+     -10.4
+    ],
+    "size": [
+     200,
+     50
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1161587278": {
+   "id": "1161587278",
+   "name": "Titulo",
+   "active": false,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1161587280",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "1152601780"
+   ],
+   "parent": "2036149047",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -15.5
+    ],
+    "size": [
+     0,
+     30
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1175668208": {
+   "id": "1175668208",
+   "name": "Titulo",
+   "active": false,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1175668210",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "160588222"
+   ],
+   "parent": "1706472740",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     1
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -15
+    ],
+    "size": [
+     0,
+     30
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1268833736": {
+   "id": "1268833736",
+   "name": "Fill",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1268833738",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      0.22125295,
+      0.990566,
+      0.19157171,
+      1
+     ],
+     "imageType": 1,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "208813294",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     0,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     1,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1359556631": {
+   "id": "1359556631",
+   "name": "Background",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1359556633",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "imageType": 1,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "1386482532",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0.15
+    ],
+    "anchorMax": [
+     1,
+     0.85
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1362977739": {
+   "id": "1362977739",
+   "name": "LogicaDoSave",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 0,
+   "components": [
+    {
+     "id": "1362977741",
+     "enabled": true,
+     "type": "MenuProgressoController",
+     "fields": {
+      "nomeCenaTransicao": "TelaDias",
+      "nomeCenaMenu": "menu",
+      "nomeCenaProgresso": "progresso",
+      "nomeCenaNovoJogo": "nivel",
+      "painelSave": null,
+      "txtDesafio": {
+       "$comp": "1638499951",
+       "go": "1638499949",
+       "type": "TextMeshProUGUI"
+      },
+      "txtDiaProgresso": {
+       "$comp": "1422573365",
+       "go": "1422573363",
+       "type": "TextMeshProUGUI"
+      },
+      "txtDemitidos": {
+       "$comp": "111145351",
+       "go": "111145349",
+       "type": "TextMeshProUGUI"
+      },
+      "txtItensUsados": {
+       "$comp": "409168936",
+       "go": "409168934",
+       "type": "TextMeshProUGUI"
+      },
+      "txtClientesAtendidos": {
+       "$comp": "722623930",
+       "go": "722623928",
+       "type": "TextMeshProUGUI"
+      },
+      "barraProgresso": {
+       "$comp": "1386482534",
+       "go": "1386482532",
+       "type": "Slider"
+      },
+      "sourceEfeitos": {
+       "$comp": "1362977742",
+       "go": "1362977739",
+       "type": "AudioSource"
+      },
+      "somCliqueMouse": {
+       "$audio": "Sounds/Geral/New project.  (14).mp3"
+      }
+     }
+    },
+    {
+     "id": "1362977742",
+     "enabled": true,
+     "type": "AudioSource",
+     "clip": null,
+     "volume": 1,
+     "loop": false,
+     "playOnAwake": false,
+     "pitch": 1,
+     "mixer": null,
+     "mixerGroup": "0"
+    }
+   ],
+   "children": [],
+   "parent": null,
+   "transform": {
+    "pos": [
+     454.4766,
+     231.24832,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "1386482532": {
+   "id": "1386482532",
+   "name": "fasesProgressos",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1386482534",
+     "enabled": true,
+     "type": "Slider",
+     "fillRect": "1268833736",
+     "handleRect": null,
+     "direction": 0,
+     "min": 0,
+     "max": 1,
+     "value": 0,
+     "wholeNumbers": false,
+     "interactable": true,
+     "onValueChanged": []
+    }
+   ],
+   "children": [
+    "1359556631",
+    "208813294",
+    "1422573363"
+   ],
+   "parent": "2036149047",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1422573363": {
+   "id": "1422573363",
+   "name": "NivelFases",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1422573365",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "1 / 5",
+     "fontSize": 18,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      -19.517883,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1386482532",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     140,
+     34
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1531042856": {
+   "id": "1531042856",
+   "name": "Tela",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1531042858",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "1706472740",
+    "2036149047",
+    "40670102",
+    "239176357",
+    "1048758630",
+    "1542785668",
+    "1620037087"
+   ],
+   "parent": "864648954",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     5
+    ],
+    "size": [
+     -60,
+     -50
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1532512172": {
+   "id": "1532512172",
+   "name": "FotoPerfil",
+   "active": false,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1532512174",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "builtin": "Knob"
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "1048758630",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0.5
+    ],
+    "anchorMax": [
+     0,
+     0.5
+    ],
+    "anchoredPos": [
+     35,
+     0
+    ],
+    "size": [
+     50,
+     50
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1542785668": {
+   "id": "1542785668",
+   "name": "Jogar",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1542785670",
+     "enabled": true,
+     "type": "Button",
+     "interactable": true,
+     "transition": 2,
+     "targetGraphic": "1542785671",
+     "colors": {
+      "m_NormalColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_HighlightedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_PressedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_SelectedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_DisabledColor": [
+       0.78431374,
+       0.78431374,
+       0.78431374,
+       0.5019608
+      ]
+     },
+     "colorMultiplier": 1,
+     "hoverSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pressedSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "onClick": [
+      {
+       "target": "1362977741",
+       "targetGo": "1362977739",
+       "targetType": "MenuProgressoController",
+       "method": "BotaoContinuar",
+       "mode": 1,
+       "arg": null
+      }
+     ]
+    },
+    {
+     "id": "1542785671",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/Botao_pequeno.png",
+      "name": "Botao_pequeno",
+      "x": 0,
+      "y": 0,
+      "w": 761,
+      "h": 191,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "967916198"
+   ],
+   "parent": "1531042856",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     0.5,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     52
+    ],
+    "size": [
+     -52,
+     52
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1611464379": {
+   "id": "1611464379",
+   "name": "Botao",
+   "active": false,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1611464381",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "builtin": "Knob"
+     },
+     "color": [
+      0.5566038,
+      0.5539783,
+      0.5539783,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [],
+   "parent": "864648954",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0
+    ],
+    "anchorMax": [
+     0.5,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     15
+    ],
+    "size": [
+     30,
+     30
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1620037087": {
+   "id": "1620037087",
+   "name": "NovoJogo",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1620037089",
+     "enabled": true,
+     "type": "Button",
+     "interactable": true,
+     "transition": 2,
+     "targetGraphic": "1620037090",
+     "colors": {
+      "m_NormalColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_HighlightedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_PressedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_SelectedColor": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "m_DisabledColor": [
+       0.78431374,
+       0.78431374,
+       0.78431374,
+       0.5019608
+      ]
+     },
+     "colorMultiplier": 1,
+     "hoverSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "pressedSprite": {
+      "file": "Images/BotaoAlternativo.png",
+      "name": "BotaoAlternativo",
+      "x": 0,
+      "y": 0,
+      "w": 732,
+      "h": 167,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "onClick": [
+      {
+       "target": "1362977741",
+       "targetGo": "1362977739",
+       "targetType": "MenuProgressoController",
+       "method": "BotaoNovoJogo",
+       "mode": 1,
+       "arg": null
+      }
+     ]
+    },
+    {
+     "id": "1620037090",
+     "enabled": true,
+     "type": "Image",
+     "sprite": {
+      "file": "Images/Botao_pequeno.png",
+      "name": "Botao_pequeno",
+      "x": 0,
+      "y": 0,
+      "w": 761,
+      "h": 191,
+      "px": 0.5,
+      "py": 0.5,
+      "ppu": 100,
+      "border": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "827712678"
+   ],
+   "parent": "1531042856",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0
+    ],
+    "anchorMax": [
+     1,
+     0
+    ],
+    "anchoredPos": [
+     0,
+     52
+    ],
+    "size": [
+     -52,
+     52
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1638499949": {
+   "id": "1638499949",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1638499951",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Desafio: Normal",
+     "fontSize": 22,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "40670102",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1706472740": {
+   "id": "1706472740",
+   "name": "Descricao",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1706472742",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "111145349",
+    "409168934",
+    "722623928",
+    "1175668208"
+   ],
+   "parent": "1531042856",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     0.5
+    ],
+    "anchorMax": [
+     0.5,
+     0.5
+    ],
+    "anchoredPos": [
+     0,
+     -32
+    ],
+    "size": [
+     520,
+     144
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "1714900348": {
+   "id": "1714900348",
+   "name": "Text (TMP)",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "1714900350",
+     "enabled": true,
+     "type": "TextMeshProUGUI",
+     "text": "Cris",
+     "fontSize": 32,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "align": 2,
+     "valign": 512,
+     "style": 1,
+     "autoSize": false,
+     "sizeMin": 18,
+     "sizeMax": 72,
+     "wrap": 1,
+     "font": "TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+     "raycastTarget": true,
+     "charSpacing": 0,
+     "lineSpacing": 0,
+     "margin": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "outline": 0,
+     "overflow": 0
+    }
+   ],
+   "children": [],
+   "parent": "1048758630",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     -40,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "2033111917": {
+   "id": "2033111917",
+   "name": "TelaProgresso",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "2033111919",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      0,
+      0,
+      0,
+      0.7
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "770700001",
+    "864648954"
+   ],
+   "parent": "538780872",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     2,
+     2,
+     1
+    ],
+    "anchorMin": [
+     0,
+     0
+    ],
+    "anchorMax": [
+     1,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     0
+    ],
+    "size": [
+     0,
+     0
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "2036149047": {
+   "id": "2036149047",
+   "name": "Progresso",
+   "active": true,
+   "tag": "Untagged",
+   "layer": 5,
+   "components": [
+    {
+     "id": "2036149049",
+     "enabled": true,
+     "type": "Image",
+     "sprite": null,
+     "color": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "imageType": 0,
+     "preserveAspect": false,
+     "fillAmount": 1,
+     "fillMethod": 4,
+     "fillOrigin": 0,
+     "fillCenter": true,
+     "raycastTarget": true,
+     "ppuMult": 1
+    }
+   ],
+   "children": [
+    "1161587278",
+    "1386482532"
+   ],
+   "parent": "1531042856",
+   "rect": {
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": 0.0,
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "anchorMin": [
+     0.5,
+     1
+    ],
+    "anchorMax": [
+     0.5,
+     1
+    ],
+    "anchoredPos": [
+     0,
+     -162
+    ],
+    "size": [
+     520,
+     40
+    ],
+    "pivot": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ },
+ "name": "progresso"
+}
